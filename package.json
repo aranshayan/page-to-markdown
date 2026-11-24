@@ -1,0 +1,36 @@
+{
+  "name": "page-to-markdown",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Browser extension (Manifest V3) that copies or downloads the current page, article or selection as clean Markdown.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "package": "npm run build && node scripts/package.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aranshayan/page-to-markdown.git"
+  },
+  "homepage": "https://github.com/aranshayan/page-to-markdown#readme",
+  "author": "aranshayan",
+  "dependencies": {
+    "@mozilla/readability": "^0.6.0",
+    "turndown": "^7.2.5",
+    "turndown-plugin-gfm": "^1.0.2"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.3.7",
+    "@types/jsdom": "^30.0.0",
+    "@types/node": "^26.6.6",
+    "@types/turndown": "^5.0.6",
+    "esbuild": "^0.28.2",
+    "jsdom": "^31.0.1",
+    "jszip": "^3.10.2",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.1"
+  }
+}

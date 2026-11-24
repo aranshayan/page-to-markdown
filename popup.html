@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Page to Markdown</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <fieldset>
+    <legend class="sr">Content to convert</legend>
+    <label><input type="radio" name="scope" value="article" /> Article</label>
+    <label><input type="radio" name="scope" value="page" /> Full page</label>
+    <label><input type="radio" name="scope" value="selection" /> Selection</label>
+  </fieldset>
+  <label class="opt"><input type="checkbox" id="frontmatter" /> Add front matter (title, source, date)</label>
+  <textarea id="preview" readonly spellcheck="false" aria-label="Markdown preview"></textarea>
+  <div class="row">
+    <button id="copy" class="primary" disabled>Copy</button>
+    <button id="save" disabled>Download .md</button>
+  </div>
+  <p id="status" role="status" aria-live="polite">Reading page…</p>
+  <script src="popup.js"></script>
+</body>
+</html>
